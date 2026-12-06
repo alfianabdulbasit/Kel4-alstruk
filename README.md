@@ -1,6 +1,6 @@
 # Sistem Manajemen Turnamen & Logistik Kompetisi
 
-Tugas besar Algoritma dan Struktur Data (Java). Satu anggota memegang satu ADT.
+Tugas besar Algoritma dan Struktur Data (Java). 
 
 | Anggota | ADT / Algoritma | Folder | Kelas utama |
 |---|---|---|---|
@@ -10,7 +10,6 @@ Tugas besar Algoritma dan Struktur Data (Java). Satu anggota memegang satu ADT.
 | 4 | Binary Tree | `anggota4-binary-tree` | `BaganGugurTree` |
 | 5 | Graph & Integrasi | `anggota5-graph-main` | `GrafRuteVenue`, `Main` |
 
-`gabungan/Main.java` adalah seluruh kode dalam satu file.
 
 ## Menjalankan
 
