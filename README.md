@@ -9,7 +9,12 @@ Tugas besar Algoritma dan Struktur Data (Java).
 | 3 | Sorting, Searching, Heap | `anggota3-sorting-searching` | `LayananKlasemenDanCari`, `HeapManual` |
 | 4 | Binary Tree | `anggota4-binary-tree` | `BaganGugurTree` |
 | 5 | Graph & Integrasi | `anggota5-graph-main` | `GrafRuteVenue`, `Main` |
-
+### Anggota Kelompok 4:
+1. **Anggota 1:** Rifky
+2. **Anggota 2:** Giary
+3. **Anggota 3:** Mia
+4. **Anggota 4:** Alfian
+5. **Anggota 5:** Faza
 
 ## Menjalankan
 
